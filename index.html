@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<body>
+<script>
+let Tamil =parseInt(prompt("Enter your Tamil mark:"));
+let English =parseInt(prompt("Enter your English mark:"));
+let Maths =parseInt(prompt("Enter your Maths mark:"));
+let Science=parseInt(prompt("Enter your Science mark:"));
+let Socialscience=parseInt(prompt("Enter your Socialscience mark:"));
+let Total =Tamil + English + Maths + Science + Socialscience
+let Average = Total/5
+if (Tamil>=40 && English>=40 && Maths>=40 && Science>=40 && Socialscience>=40 && Average>=90) {
+    console.log("your Total:",Total,"your Average:",Average," your grade is A")
+}
+else if(Tamil>=40 && English>=40 && Maths>=40 && Science>=40 && Socialscience>=40 && Average>=75 && Average<=89) {
+    console.log("your Total:",Total,"your Average:",Average," your grade is B")
+}
+ else if(Tamil>=40 && English>=40 && Maths>=40 && Science>=40 && Socialscience>=40 && Average>=60 && Average<=74) {
+    console.log("your Total:",Total,"your Average:",Average," your grade is C")
+}else if(Tamil>=40 && English>=40 && Maths>=40 && Science>=40 && Socialscience>=40 &&Average>=40&& Average<=59) {
+    console.log("your Total :",Total,"your Average:",Average," your grade is D")
+}else if(Tamil<40||English<40||Maths<40||Science<40||Socialscience<40||Average<40) {
+    console.log("your Total :",Total,"your Average:",Average," you are fail")
+}
+    </script>
+</body>
+</html>
